@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Sora:wght@100..800&display=swap');
+
+@import 'tailwindcss';
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Sora', sans-serif;
+}
+body {
+  font-family: var(--font-sans);
+}
+
+.custom-border {
+  @apply border-[1.5px] border-gray-100 dark:border-gray-700;
+}
+
+.filter-white {
+  filter: brightness(0) invert(1);
+}
+.filter-gray-500 {
+  filter: brightness(0) saturate(100%) invert(46%) sepia(9%) saturate(400%)
+    hue-rotate(185deg) brightness(90%) contrast(85%);
+}
+.filter-gray-300 {
+  filter: brightness(0) saturate(100%) invert(85%) sepia(5%) saturate(200%)
+    hue-rotate(185deg) brightness(105%) contrast(80%);
+}
+.filter-gray-400 {
+  filter: brightness(0) saturate(100%) invert(65%) sepia(7%) saturate(300%)
+    hue-rotate(185deg) brightness(95%) contrast(82%);
+}
+.filter-red-500 {
+  filter: brightness(0) saturate(100%) invert(45%) sepia(73%) saturate(2475%)
+    hue-rotate(333deg) brightness(97%) contrast(95%);
+}
+.filter-purple-500 {
+  filter: brightness(0) saturate(100%) invert(26%) sepia(90%) saturate(1400%)
+    hue-rotate(268deg) brightness(90%) contrast(95%);
+}
+.filter-blue-500 {
+  filter: brightness(0) saturate(100%) invert(36%) sepia(98%) saturate(1200%)
+    hue-rotate(201deg) brightness(100%) contrast(95%);
+}
+.filter-red-500 {
+  filter: brightness(0) saturate(100%) invert(27%) sepia(95%) saturate(2000%)
+    hue-rotate(350deg) brightness(100%) contrast(90%);
+}
+.filter-amber-400 {
+  filter: brightness(0) saturate(100%) invert(75%) sepia(85%) saturate(800%)
+    hue-rotate(5deg) brightness(105%) contrast(95%);
+}
